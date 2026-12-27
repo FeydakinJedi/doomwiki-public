@@ -2,11 +2,11 @@
 # TEMPLATE: set the repo owner (setup.sh does this) and base_url (your sveltia-cms-auth Worker URL), and site_url.
 backend:
   name: github
-  repo: FeydakinJedi/ttrpgwiki-public
+  repo: FeydakinJedi/doomwiki-public
   branch: main
-  base_url: https://CHANGE-ME.workers.dev
+  base_url: https://sveltia-cms-auth.acdn01.workers.dev
 
-site_url: https://wiki.example.com
+site_url: https://doomwiki-public.akashic-records.space
 publish_mode: editorial_workflow   # each edit opens a PR, which gets a Cloudflare preview URL
 media_folder: public/img
 public_folder: /img
