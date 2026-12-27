@@ -1,0 +1,335 @@
+---
+title: "Feats"
+---
+
+## Acrobatic
+You are adept at moving gracefully, and sometimes beguilingly. You gain the following benefits:
+- You do not suffer opportunity attacks for moving out of a creature’s reach.    
+- You may move through the space of a hostile creature.    
+- Your base speed is increased by 5 feet.    
+## Actor
+Skilled at mimicry and dramatics, you gain the following benefits:
+- Increase your Charisma score by 1, to a maximum of 20.    
+- You have advantage on Charisma (Deception) and Charisma (Performance) checks when trying to pass yourself off as a different person.    
+- You can mimic the speech of another person or the sounds made by other creatures. You must have heard the person speaking, or heard the creature make the sound, for at least 1 minute. A successful Wisdom (Insight) check contested by your Charisma (Deception) check allows a listener to determine that the effect is faked.    
+## Alert
+Always on the lookout for danger, you gain the following benefits:
+- You gain a +5 bonus to initiative.    
+- You can't be surprised while you are conscious.    
+- Other creatures don't gain advantage on attack rolls against you as a result of being unseen by you.    
+## Athlete
+You have undergone extensive physical training to gain the following benefits:
+- Increase your Strength or Dexterity by 1, to a maximum of 20.    
+- When you are prone, standing up uses only 5 feet of your movement.    
+- Climbing doesn't cost you extra movement.    
+- You can make a running long jump or a running high jump after moving only 5 feet on foot, rather than 10 feet.    
+## Cantina Fighter
+You are accustomed to battles in unusual and crowded locations, honing your ability to improvise. You gain the following benefits:
+- When you take the Disengage action you may choose to dive, moving up to 10 feet instead of 5. Doing so leaves you prone at the end of your movement.    
+- You are proficient in all improvised weapons.    
+- You no longer suffer disadvantage when attacking with a ranged weapon against a target within 5 feet.    
+## Charger
+When you use your action to Dash, you can use a bonus action to make one melee weapon attack or to shove a creature. If you move at least 10 feet in a straight line immediately before taking this bonus action, you either gain a +5 bonus to the attack's damage roll (if you chose to make a melee attack and hit) or push the target up to 10 feet away from you (if you chose to shove and you succeed).
+## Chaotic Wilding
+**Prerequisites:** 4th level [Dovarri](/doomspace/guidebook/classes/wilder/dovarri/)
+You have a lot of power and very little control over it. You gain [Ability Score Increase](#ability-score-increase) and [Chaotic Flare](#chaotic-flare)
+#### Ability Score Increase
+Increase one ability score of your choice by 1, to a maximum of 20.
+#### Chaotic Flare
+When you roll a 1 or a 20 on an attack roll or a saving throw, the magic of chaos flows through you. Roll a d4 and consult the Chaotic Flares table to determine what happens. A flare lasts until the end of your next turn, and a new flare can't occur until after the first flare ends.
+
+|d4|Flare|
+|--:|---|
+|1|**Battle Fury.** A creature of your choice that you can see is filled with reckless fury. It has advantage on attack rolls and disadvantage on ability checks.|
+|2|**Disruption Field.** Waves of energy ripple around you. Every creature that starts its turn within 5 feet of you, or that moves into that area for the first time on a turn, takes 1d8 force damage.|
+|3|**Unbound.** When you move, you can use some or all of your walking speed to teleport yourself once, along with any equipment you're wearing or carrying, up to the distance used to an unoccupied space that you can see.|
+|4|**Wailing Winds.** Winds swirl in a 15-foot-radius sphere centered on you. You and any other creatures in that area have disadvantage on Wisdom saving throws.|
+## Chef
+Time spent mastering the culinary arts has paid off, granting you the following benefits:
+- Increase your Constitution or Wisdom by 1, to a maximum of 20.    
+- You gain proficiency with cook's utensils if you don't already have it.    
+- As part of a short rest, you can cook special food, provided you have ingredients and cook's utensils on hand. You can prepare enough of this food for a number of creatures equal to 4 + your proficiency bonus. At the end of the short rest, any creature who eats the food and spends one or more Hit Dice to regain hit points regains an extra 1d8 hit points.    
+- With one hour of work or when you finish a long rest, you can cook a number of treats equal to your proficiency bonus. These special treats last 8 hours after being made. A creature can use a bonus action to eat one of those treats to gain temporary hit points equal to your proficiency bonus.    
+## Closeup Magic Douche
+You’re really good at closeup magic and some people like that. You gain proficiency with performance checks and disadvantage on persuasion checks.
+## Crusher
+You are practiced in the art of crushing your enemies, granting you the following benefits:
+- Increase your Strength or Constitution by 1, to a maximum of 20.    
+- Once per turn, when you hit a creature with an attack that deals bludgeoning damage, you can move it 5 feet to an unoccupied space, provided the target is no more than one size larger than you.    
+- When you score a critical hit that deals bludgeoning damage to a creature, attack rolls against that creature are made with advantage until the start of your next turn.    
+## Defensive Duelist
+When you are wielding a finesse weapon with which you are proficient and another creature hits you with a melee attack, you can use your reaction to add your proficiency bonus to your AC for that attack, potentially causing the attack to miss you.
+## Dragonsquire
+**Prerequisites:** [Drakhanic](/doomspace/guidebook/the-setting/tongues/drakhanic/) origin, martial class
+Your training in the ways of the Kin grants you [Mount Up](#mount-up) and [Precise Strike](#precise-strike):
+#### Mount Up
+Mounting or dismounting costs you only 5 feet of movement.
+#### Precise Strike
+Once per turn, when you make a weapon attack roll against a creature, you can cause the attack roll to have advantage. If the attack hits, you roll a d8 and add the number rolled as a bonus to the attack's damage roll. You can use this benefit a number of times equal to your proficiency bonus, but a use is expended only if the attack hits. You regain all expended uses when you finish a long rest.
+## Dual Wielder
+You master fighting with two weapons, gaining the following benefits:
+- You gain a +1 bonus to AC while you are wielding a separate melee weapon in each hand.    
+- You can use two-weapon fighting even when the one-handed melee weapons you are wielding aren't light.    
+- You can draw or stow two one-handed weapons when you would normally be able to draw or stow only one.    
+## Durable
+Hardy and resilient, you gain the following benefits:
+- Increase your Constitution score by 1, to a maximum of 20.    
+- When you roll a Hit Die to regain hit points, the minimum number of hit points you regain from the roll equals twice your Constitution modifier (minimum of 2).    
+## Ferrix Paladin
+**Prerequisites:** 4th level, [Paladin](/doomspace/guidebook/occupations/paladin/) background, sworn to [House Ferrix](/doomspace/guidebook/the-setting/local-history--contemporary-interstellar-politics/factions/houses/house-ferrix/)
+You are a paladin of House Ferrix, a demanding House responsible for maintaining its near complete monopoly on mining in the Helican system. Bravery steels your spirit, granting you Ability Score Increase and [Demoralizing Strike](#demoralizing-strike):
+#### Ability Score Increase
+Increase your Intelligence, Wisdom, or Charisma by 1, to a maximum of 20.
+#### Demoralizing Strike
+Once per turn, when you hit a creature with a weapon attack roll, you can attempt to frighten that target. The target must make a Wisdom saving throw (DC equals 8 + your proficiency bonus + the ability modifier of the score increased by this feat). On a failed save, the target is frightened of you until the end of your next turn. On a successful save, the target has disadvantage on the next attack roll it makes before the end of its next turn.
+You can use this benefit a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
+## Fighting Initiate
+**Prerequisite:** Proficiency with a martial weapon
+Your martial training has helped you develop a particular style of fighting. As a result, you learn one Fighting Style option of your choice from the fighter class (PHB). If you already have a style, the one you choose must be different.
+## Flame and Void
+**Prerequisites:** 4th level, Wisdom 13+, [G'vardruun](/doomspace/guidebook/classes/ao-si/warder/gvardruun/) class
+You have learned to focus past external stimuli. Body, mind, and soul become one in combat. Instinct and intuition guide your blade as surely as muscle and agility. By spending an action focusing, the character can use their Wisdom modifier in place of their Strength modifier for the remainder of the melee. With a Wisdom check of 25, the two modifiers will stack.
+## Flames of Judgement
+**Prerequisites:** [Sukkalim](/doomspace/guidebook/species/ganxul/sukkalim/) with [Channeling](/doomspace/guidebook/classes/ao-si/space-wizard/channeling/) skill
+You can tap into an ancient Sukkalim ability to produce and control fire. You gain the following benefits:
+- Increase your Intelligence or Charisma by 1, to a maximum of 20.    
+- When you roll fire damage for a weave or namšub, you can reroll any roll of 1 on the fire damage dice, but you must use the new roll, even if it is another 1.    
+- Whenever you enact a weave or namšub that deals fire damage, you can cause flames to wreathe you until the end of your next turn. The flames don't harm you or your possessions, and they shed bright light out to 30 feet and dim light for an additional 30 feet. While the flames are present, any creature within 5 feet of you that hits you with a melee attack takes 1d4 fire damage.    
+## Forcebending Adept
+**Prerequisites:** 4th level, [Forcebending](/doomspace/guidebook/classes/ao-si/space-wizard/meta-sense-and-talents/#forcebending-common) Talent
+You gain Ability Score Increase and [Stasis Strike](#stasis-strike):
+#### Ability Score Increase
+Increase one ability score of your choice by 1, to a maximum of 20.
+#### Stasis Strike
+Once per turn, when you damage a creature you can see within 60 feet of yourself, you can deal an extra 1d8 force damage to the target, and it must make a Wisdom saving throw (DC equal to 8 + your proficiency bonus + the modifier of your casting ability). On a successful save, the target escapes. On a failed save, the target has the restrained condition until the start of your next turn.
+You can use this benefit a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
+## Grappler
+**Prerequisite:** Strength 13 or higher
+You've developed the skills necessary to hold your own in close-quarters grappling. You gain the following benefits:
+- You have advantage on attack rolls against a creature you are grappling.    
+- You can use your action to try to pin a creature grappled by you. To do so, make another grapple check. If you succeed, you and the creature are both restrained until the grapple ends.   
+## Great Weapon Master
+You've learned to put the weight of a weapon to your advantage, letting its momentum empower your strikes. You gain the following benefits:
+- On your turn, when you score a critical hit with a melee weapon or reduce a creature to 0 hit points with one, you can make one melee weapon attack as a bonus action.    
+- Before you make a melee attack with a heavy weapon that you are proficient with, you can choose to take a -5 penalty to the attack roll. If the attack hits, you add +10 to the attack's damage.    
+## Gunnery Expert
+You have been trained to operate mounted weapons on land, air, and space [Vehicles](/doomspace/guidebook/rides/vehicles/). You gain the following benefits:
+- Increase your Dexterity score by 1, to a maximum of 20.    
+- You count as proficient in vehicle weapons.    
+- Provided Gambits are never expended by you if they come from a gunnery battle station, making them completely reusable as though they were tricks.    
+## Hand Fighting
+**Prerequisite:** [Simian](/doomspace/guidebook/species/simian/simian/)
+You are skilled in the Hadozee techniques of fighting with your hands and feet. Your hand-to-hand combat does 1d6 damage.
+
+## Healer
+You are an able physician, allowing you to mend wounds quickly and get your allies back in the fight. You gain the following benefits:
+- When you use a healer's kit to stabilize a dying creature, that creature also regains 1 hit point.    
+- As an action, you can spend one use of a healer's kit to tend to a creature and restore 1d6 + 4 hit points to it, plus additional hit points equal to the creature's maximum number of Hit Dice. The creature can't regain hit points from this feat again until it finishes a short or long rest.    
+## Heavily Armored
+**Prerequisite:** Proficiency with medium armor
+You have trained to master the use of heavy armor, gaining the following benefits:
+- Increase your Strength score by 1, to a maximum of 20.    
+- You gain proficiency with heavy armor.    
+## Heavy Armor Master
+**Prerequisites:** Proficiency with heavy armor
+You can use your armor to deflect strikes that would kill others. You gain the following benefits:
+- Increase your Strength score by 1, to a maximum of 20.    
+- While you are wearing heavy armor, bludgeoning, piercing, and slashing damage that you take from mundane attacks is reduced by 3.    
+## Hesher Fury
+**Prerequisites:** Raised among [Hesher](/doomspace/guidebook/species/anthropite/hesher/)s in the wastes of [Hessius Prime](/doomspace/guidebook/the-setting/worlds/delta-perimeter/hessius-prime/)
+Your fury burns tirelessly. You gain the following benefits:
+- Increase your Strength or Constitution by 1, to a maximum of 20.    
+- When you hit with an attack using a simple or martial weapon, you can roll one of the weapon's damage dice an additional time and add it as extra damage of the weapon's damage type. Once you use this ability, you can't use it again until you finish a short or long rest.    
+- Once per long rest, you can use your reaction to make one weapon attack.    
+## Infernal Constitution
+**Prerequisite:** [g'anXul](/doomspace/guidebook/species/ganxul/ganxul/)
+Fiendish blood runs strong in you, unlocking a resilience akin to that legendarily possessed by ancient dragons and Ba’atori. You gain the following benefits:
+- Increase your Constitution score by 1, to a maximum of 20.    
+- You have resistance to cold and poison damage.    
+- You have advantage on saving throws against being poisoned.    
+## Inspiring Leader
+**Prerequisite:** Charisma 13 or higher
+You can spend 10 minutes inspiring your companions, shoring up their resolve to fight. When you do so, choose up to six friendly creatures (which can include yourself) within 30 feet of you who can see or hear you and who can understand you. Each creature can gain temporary hit points equal to your level + your Charisma modifier. A creature can't gain temporary hit points from this feat again until it has finished a short or long rest.
+## Keen Mind
+You have a mind that can track time, direction, and detail with uncanny precision. You gain the following benefits:
+- Increase your Intelligence score by 1, to a maximum of 20.    
+- You always know which way is north.    
+- You always know the number of hours left before the next sunrise or sunset.    
+- You can accurately recall anything you have seen or heard within the past month.    
+## Lightly Armored
+You have trained to master the use of light armor, gaining the following benefits:
+- Increase your Strength or Dexterity by 1, to a maximum of 20.    
+- You gain proficiency with light armor.    
+## Linguist
+You have studied languages and codes, gaining the following benefits:
+- Increase your Intelligence score by 1, to a maximum of 20.    
+- You learn three languages of your choice.    
+- You can ably create written ciphers. Others can't decipher a code you create unless you teach them, they succeed on an Intelligence check (DC equal to your Intelligence score + your proficiency bonus), or they use magic to decipher it.    
+## Lucky
+You have inexplicable luck that seems to kick in at just the right moment. You have 3 luck points. Whenever you make an attack roll, an ability check, or a saving throw, you can spend one luck point to roll an additional d20. You can choose to spend one of your luck points after you roll the die, but before the outcome is determined. You choose which of the d20s is used for the attack roll, ability check, or saving throw.
+You can also spend one luck point when an attack roll is made against you. Roll a d20, and then choose whether the attack uses the attacker's roll or yours. If more than one creature spends a luck point to influence the outcome of a roll, the points cancel each other out; no additional dice are rolled.
+You regain your expended luck points when you finish a long rest.
+## Martial Adept
+You have martial training that allows you to perform special combat maneuvers. You gain the following benefits:
+- You learn two maneuvers of your choice from among those available to the Battle Master archetype in the fighter class. If a maneuver you use requires your target to make a saving throw to resist the maneuver's effects, the saving throw DC equals 8 + your proficiency bonus + your Strength or Dexterity modifier (your choice).    
+- You gain one superiority die, which is a d6 (this die is added to any superiority dice you have from another source). This die is used to fuel your maneuvers. A superiority die is expended when you use it. You regain your expended superiority dice when you finish a short or long rest.    
+## Medium Armor Master
+**Prerequisite:** Proficiency with medium armor
+You have practiced moving in medium armor to gain the following benefits:
+- Wearing medium armor doesn't impose disadvantage on your Dexterity (Stealth) checks.    
+- When you wear medium armor, you can add 3, rather than 2, to your AC if you have a Dexterity of 16 or higher.    
+## Metamagic Adept
+**Prerequisites:** [Dovarri](/doomspace/guidebook/classes/wilder/dovarri/) with [Inventive Caster](/doomspace/guidebook/classes/wilder/dovarri-paths/#inventive-caster) feature
+You've learned how to exert your will on your spells to alter how they function. You learn two Metamagic options of your choice from the 5e sorcerer class (work with your DM to reflavor as needed). You can use only one Metamagic option on a weave when you pull it, unless the option says otherwise. Whenever you reach a level that grants the Ability Score Improvement feature, you can replace one of these Metamagic options with another one from the sorcerer class.
+You gain 2 sorcery points to spend on Metamagic (these points are added to any sorcery points you have from another source but can be used only on Metamagic). You regain all spent sorcery points when you finish a long rest.
+## Moderately Armored
+**Prerequisite:** Proficiency with light armor
+You have trained to master the use of medium armor and shields, gaining the following benefits:
+- Increase your Strength or Dexterity by 1, to a maximum of 20.    
+- You gain proficiency with medium armor and shields.    
+## Mobile
+You are exceptionally speedy and agile. You gain the following benefits:
+- Your speed increases by 10 feet.    
+- When you use the Dash action, difficult terrain doesn't cost you extra movement on that turn.    
+- When you make a melee attack against a creature, you don't provoke opportunity attacks from that creature for the rest of the turn, whether you hit or not.    
+## Mounted Combatant
+**Prerequisite:** [Dragonaut](/doomspace/guidebook/classes/dragon-rider/dragonaut/) class
+You are a dangerous foe to face while mounted. While you are mounted and aren't incapacitated, you gain the following benefits:
+- You have advantage on melee attack rolls against any unmounted creature that is smaller than your mount.    
+- You can force an attack targeted at your mount to target you instead.    
+- If your mount is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, it instead takes no damage if it succeeds on the saving throw, and only half damage if it fails.    
+## Observant
+Quick to notice details of your environment, you gain the following benefits:
+- Increase your Intelligence or Wisdom by 1, to a maximum of 20.    
+- If you can see a creature's mouth while it is speaking a language you understand, you can interpret what it's saying by reading its lips.    
+- You have a +5 bonus to your passive Wisdom (Perception) and passive Intelligence (Investigation) scores.    
+## Paendraag Paladin
+**Prerequisites:** 4th level, [Paladin](/doomspace/guidebook/occupations/paladin/) background, sworn to [House Paendraag](/doomspace/guidebook/the-setting/local-history--contemporary-interstellar-politics/factions/houses/house-paendraag/)
+You are a paladin of House Paendraag, an old and powerful House known for its powerful leadership. Your resolve grants you an Ability Score Increast and [Bolstering Rally](#bolstering-rally):
+#### Ability Score Increase
+Increase your Constitution, Wisdom, or Charisma by 1, to a maximum of 20.
+#### Bolstering Rally
+As a bonus action, you can encourage one creature you can see within 30 feet of yourself (you can choose yourself). If the target can see or hear you, the target gains temporary hit points equal to 1d8 + your proficiency bonus + the ability modifier of the ability score increased by this feat.
+You can use this bonus action a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
+## Personalized Gear
+You tend to customize your weapons, armor, tools, and other equipment to your particular tastes and physiology. You gain the following benefits:
+- Any mundane carried equipment, weapon, or armor you take with you for 7 days or more counts as Personalized to you, unless you choose not to alter it.    
+- Any other creatures attempting to use items Personalized to you make skill and attack rolls with disadvantage when doing so.    
+- Upon any mundane weapon becoming Personalized to you, if it already deals a damage type other than bludgeoning, piercing, or slashing you may change its default damage type to another of your choosing. Example: You could personalize your laser rifle dealing heat damage so that it now deals electrical damage.    
+## Phynn Accuracy
+**Prerequisite:** [Phynn](/doomspace/guidebook/the-setting/tongues/phynn/) lineage
+The accuracy of the Phynn is legendary, especially that of Phynn archers. You have uncanny aim with attacks that rely on precision rather than brute force. You gain the following benefits:
+- Increase your Dexterity, Intelligence, Wisdom, or Charisma by 1, to a maximum of 20.    
+- Whenever you have advantage on an attack roll using Dexterity, Intelligence, Wisdom, or Charisma, you can reroll one of the dice once.    
+## Polearm Master
+You can keep your enemies at bay with reach weapons. You gain the following benefits:
+- When you take the Attack action and attack with only a glaive, halberd, quarterstaff, or spear, you can use a bonus action to make a melee attack with the opposite end of the weapon; this attack uses the same ability modifier as the primary attack. The weapon's damage die for this attack is a d4, and the attack deals bludgeoning damage.    
+- While you are wielding a glaive, halberd, pike, quarterstaff, or spear, other creatures provoke an opportunity attack from you when they enter the reach you have with that weapon.    
+## Procedural Gambits
+**Prerequisite:** Intelligence 13 or higher
+You have learned a number of gambits that you can pull as Procedures, just as a Genius might for their gambits. These gambits are documented in your Procedures book, which you must have in hand when employing them.
+When you gain this feat, you acquire a Procedure book holding two 1st-level gambits of your choice from any school or schools. Your gambit pulling ability is Intelligence. Using this feat, you can pull each gambit once at its lowest level, and you must finish a long rest before you can pull it in this way again.
+If you come across a gambit in written form, such as in someone else’s Procedure book or experimental notes, you might be able to add it to your Procedure book. The gambit’s level can be no higher than half your level (rounded up), and it must have the Procedure tag.
+The process of copying the gambit into your Procedure book takes 2 hours per level of the gambit and costs 50 credits per level. The cost represents materials you go through as you figure out just how you would conduct this Procedure yourself.
+_Available gambits can be found in the[ Hyperlanes v1.3 manual](https://drive.google.com/file/d/1ihgoGNbbu4gh4CqyoE2szG81YYzp9W8E/view?usp=drive_link)._
+## Prodigy
+**Prerequisite:** Anthropoid (restricted: [Wraith](/doomspace/guidebook/species/wraith/), [Kreen](/doomspace/guidebook/species/kreen/), [Yogg](/doomspace/guidebook/species/yogg/))
+You are a firestarter, a twisted firestarter. You also have a knack for learning new things. You gain the following benefits:
+- You gain one skill proficiency of your choice, one tool proficiency of your choice, and fluency in one language of your choice.    
+- Choose one skill in which you have proficiency. You gain expertise with that skill, which means your proficiency bonus is doubled for any ability check you make with it. The skill you choose must be one that isn't already benefiting from a feature, such as Expertise, that doubles your proficiency bonus.    
+## Resilient
+Choose one ability score. You gain the following benefits:
+- Increase the chosen ability score by 1, to a maximum of 20.    
+- You gain proficiency in saving throws using the chosen ability.    
+## Revenant Blade
+**Prerequisite:** [Phynn](/doomspace/guidebook/the-setting/tongues/phynn/)
+You are trained in the Phynn art of the double-bladed scimitar. You gain the following benefits:
+- Increase your Strength or Dexterity by 1, to a maximum of 20.    
+- While you are holding a double-bladed scimitar with two hands, you gain a +1 bonus to Armor Class.    
+- A double-bladed scimitar has the finesse property when you wield it.    
+## Ruin Raider
+Alert to the hidden traps and secret doors found in many dungeons, you gain the following benefits:
+- You have advantage on Wisdom (Perception) and Intelligence (Investigation) checks made to detect the presence of secret doors.    
+- You have advantage on saving throws made to avoid or resist traps.    
+- You have resistance to the damage dealt by traps.    
+- Traveling at a fast pace doesn't impose the normal -5 penalty on your passive Wisdom (Perception) score.    
+## Savage Attacker
+Once per turn when you roll damage for a melee weapon attack, you can reroll the weapon's damage dice and use either total.
+## Second Chance
+**Prerequisites:** [Mungo](/doomspace/guidebook/the-setting/tongues/mungo/) lineage
+Fortune favors you when someone tries to strike you. You gain the following benefits:
+- Increase your Dexterity, Constitution, or Charisma by 1, to a maximum of 20.    
+- When a creature you can see hits you with an attack roll, you can use your reaction to force that creature to reroll. Once you use this ability, you can't use it again until you roll initiative at the start of combat or until you finish a short or long rest.    
+## Sentinel
+You have mastered techniques to take advantage of every drop in any enemy's guard, gaining the following benefits:
+- When you hit a creature with an opportunity attack, the creature's speed becomes 0 for the rest of the turn.    
+- Creatures provoke opportunity attacks from you even if they take the Disengage action before leaving your reach.    
+- When a creature within 5 feet of you makes an attack against a target other than you (and that target doesn't have this feat), you can use your reaction to make a melee weapon attack against the attacking creature.    
+## Sharpshooter
+You have mastered ranged weapons and can make shots that others find impossible. You gain the following benefits:
+- Attacking at long range doesn't impose disadvantage on your ranged weapon attack rolls.    
+- Your ranged weapon attacks ignore half cover and three-quarters cover.    
+- Before you make an attack with a ranged weapon that you are proficient with, you can choose to take a -5 penalty to the attack roll. If the attack hits, you add +10 to the attack's damage.    
+## Shield Master
+You use shields not just for protection but also for offense. You gain the following benefits while you are wielding a shield:
+- If you take the Attack action on your turn, you can use a bonus action to try to shove a creature within 5 feet of you with your shield.    
+- If you aren't incapacitated, you can add your shield's AC bonus to any Dexterity saving throw you make against a spell or other harmful effect that targets only you.    
+- If you are subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you can use your reaction to take no damage if you succeed on the saving throw, interposing your shield between yourself and the source of the effect.    
+## Skill Expert
+You have honed your proficiency with particular skills, granting you the following benefits:
+- Increase one ability score of your choice by 1, to a maximum of 20.    
+- You gain proficiency in one skill of your choice.    
+- Choose one skill in which you have proficiency. You gain expertise with that skill, which means your proficiency bonus is doubled for any ability check you make with it. The skill you choose must be one that isn't already benefiting from a feature, such as Expertise, that doubles your proficiency bonus.    
+## Skilled
+You gain proficiency in any combination of three skills or tools of your choice.
+## Skulker
+**Prerequisite:** Dexterity 13 or higher
+You are expert at slinking through shadows. You gain the following benefits:
+- You can try to hide when you are lightly obscured from the creature from which you are hiding. 
+- When you are hidden from a creature and miss it with a ranged weapon attack, making the attack doesn't reveal your position.    
+- Dim light doesn't impose disadvantage on your Wisdom (Perception) checks relying on sight.    
+## Slasher
+You've learned where to cut to have the greatest results, granting you the following benefits:
+- Increase your Strength or Dexterity by 1, to a maximum of 20.    
+- Once per turn when you hit a creature with an attack that deals slashing damage, you can reduce the speed of the target by 10 feet until the start of your next turn.    
+- When you score a critical hit that deals slashing damage to a creature, you grievously wound it. Until the start of your next turn, the target has disadvantage on all attack rolls.    
+## Squat Nimbleness
+**Prerequisite:** Small size
+You are uncommonly nimble for your race. You gain the following benefits:
+- Increase your Strength or Dexterity by 1, to a maximum of 20.    
+- Increase your walking speed by 5 feet.    
+- You gain proficiency in the Acrobatics or Athletics skill (your choice).    
+- You have advantage on any Strength (Athletics) or Dexterity (Acrobatics) check you make to escape from being grappled.    
+## Tough
+Your hit point maximum increases by an amount equal to twice your level when you gain this feat. Whenever you gain a level thereafter, your hit point maximum increases by an additional 2 hit points.
+## Veixi Paladin
+**Prerequisites:** 4th level, [Paladin](/doomspace/guidebook/occupations/paladin/) background, sworn to [House Veixi](/doomspace/guidebook/the-setting/local-history--contemporary-interstellar-politics/factions/houses/house-veixi/)
+You are a paladin of House Veixi, a growing House which emphasises training its soldiers to work as an effective team. You excel in group combat and gain an Ability Score Increase and [Commanding Rally](#commanding-rally):
+#### Ability Score Increase
+Increase your Strength, Dexterity, or Constitution by 1, to a maximum of 20.
+#### Commanding Rally
+As a bonus action, you can command one ally within 30 feet of yourself to attack. If that ally can see or hear you, they can immediately make one weapon attack as a reaction. If the attack hits, the ally can roll a d8 and add the number rolled as a bonus to the attack's damage roll.
+You can use this bonus action a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
+## Vigor of the Ohgrymmah
+**Prerequisites:** 4th level, [Ôhgyrr](/doomspace/guidebook/species/ôhgyrr/)
+You've manifested the resilience emblematic of your people, granting you an Ability Score Increase, [Bulwark](#bulwark), and [Iron Stomach](#iron-stomach):
+#### Ability Score Increase
+Increase your Strength, Constitution, or Wisdom by 1, to a maximum of 20.
+#### Bulwark
+When you are subjected to an effect that would move you at least 5 feet or give you the prone condition, you can use your reaction to steady yourself. You aren't moved and don't have the prone condition.
+#### Iron Stomach
+Whenever you eat food as part of a short rest and spend one or more Hit Dice to regain hit points, you regain additional hit points equal to your Constitution modifier + your proficiency bonus.
+## Weapon Master
+You have practiced extensively with a variety of weapons, gaining the following benefits:
+- Increase your Strength or Dexterity by 1, to a maximum of 20.    
+- You gain proficiency with four weapons of your choice. Each one must be a simple or a martial weapon.    
+## Witch Slayer
+You have practiced techniques useful in melee combat against channelers, gaining the following benefits:
+- When a creature within 5 feet of you enacts a non-mundane gambit (ie: [Sidhi](/doomspace/guidebook/classes/ao-si/space-wizard/sidhi/) or [Dovarri](/doomspace/guidebook/classes/wilder/dovarri/) [weaves](/doomspace/guidebook/classes/ao-si/space-wizard/channeling/) or [Weedian](/doomspace/guidebook/classes/druid/weedian/) riffs, you can use your reaction to make a melee weapon attack against that creature.    
+- When you damage a creature that is concentrating on a nonmundane effect, that creature has disadvantage on the saving throw it makes to maintain its concentration.    
+- You have advantage on saving throws against nonmundane effects enacted by creatures within 5 feet of you.    
+## Wraith Fortitude
+**Prerequisites:** [Wraith](/doomspace/guidebook/species/wraith/)
+You gain the following benefits:
+- Increase your Constitution score by 1, to a maximum of 20.    
+- Whenever you take the Dodge action in combat, you can spend one Hit Die to heal yourself. Roll the die, add your Constitution modifier, and regain a number of hit points equal to the total (minimum of 1).

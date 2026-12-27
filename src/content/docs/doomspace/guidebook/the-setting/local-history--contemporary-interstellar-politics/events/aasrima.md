@@ -1,0 +1,5 @@
+---
+title: "Aasrima"
+---
+
+The mythical archailects known in the old tongues as Aasrima (also known as ‘the ancient ones’ or the universe’s ‘first children’) can be explained neither by biology, chemistry, nor physics. However, the existence of archailects would explain a lot of otherwise unexplainable phenomena in the observable world. There is absolutely no concrete physical proof that this ancient race of pure energy and immense intellect ever existed except that their descriptions exist in the mythology of every sapient species mankind has ever encountered. In many faiths the Aasrima are still variously considered to be gods, angels, demigods, ascended beings, or cursed extradimensional entities. The [Phynn](/doomspace/guidebook/the-setting/tongues/phynn/) believe their ancestors to have been servants of the Aasrima. Older texts vary in their descriptions, some describing them as ascended beings others describing them as the very creators of the universe itself. The most recently document Aasrima sighting is in the Phynn history of their war with Ba’ator tens of thousands of years ago.

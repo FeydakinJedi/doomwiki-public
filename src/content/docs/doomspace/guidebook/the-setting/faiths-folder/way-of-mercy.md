@@ -1,0 +1,5 @@
+---
+title: "Way of Mercy"
+---
+
+The [Mihiretti](/doomspace/guidebook/species/anthropite/mihiretti/) faith was born on [Mihariin](/doomspace/guidebook/the-setting/worlds/beta-perimeter/ghul-cantaphae/mihariin/), but has spread quickly to other worlds, preaching thankfulness for the gift of life, a duty to protect the helpless, and a near-stoic resolve in pursuit of selfless virtue and compassion. It is believed that [Mhyzhmurn](/doomspace/guidebook/the-setting/worlds/beta-perimeter/ghul-cantaphae/mhyzhmurn/) was once a different world. A planet Mihiretti call “Elysium.” Millions of years ago, it is said, the planet Tartaxis collided with Elysium, destroying any hopes of the world forming life, but from this collision the Mother, Father, and Sister were formed: Mihariin, Mhyzhmurn, and a’Sor. Neither the hellish superplanet Mhyzhmurn, nor its barren moon a’Sor can support life. On Mhzhmurn, instant death is guaranteed, even in a voidsuit. Mihariin, however hot, arid, and testing, is able to support life, though only the hardiest survive. Fellowship is necessary to survive on Mihariin.

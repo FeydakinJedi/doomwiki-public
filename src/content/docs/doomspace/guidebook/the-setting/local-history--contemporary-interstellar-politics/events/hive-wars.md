@@ -1,0 +1,5 @@
+---
+title: "Hive Wars"
+---
+
+About six centuries before the end of the [Phynn](/doomspace/guidebook/the-setting/tongues/phynn/) Era ([Phynn Empire](/doomspace/guidebook/the-setting/local-history--contemporary-interstellar-politics/events/phynn-empire/)), a race of insectoid aliens attacked from the inner spinward direction. They found [Firis](/doomspace/guidebook/the-setting/worlds/beta-perimeter/firis/firis/) first and were met with impressive resistance. By the time they approached the inner worlds, the whole of the Garden was experiencing its first true intragalactic war. Peace talks were out of the question as complex communication with the species was impossible. The war was devastating and lasted almost 300 years, ultimately ending with the varelse invaders abandoning their efforts and retreating to their ‘Dominion’ (Hivespace) in the galaxy. It’s popularly assumed that they found mankind too tough an adversary, but it’s more likely that they became embroiled in another war back home, perhaps with [The Wraith](/doomspace/guidebook/the-setting/local-history--contemporary-interstellar-politics/events/the-wraith/).
