@@ -8,6 +8,7 @@ title: "The Fart Squad"
 - Grari
 - Nyx
 - Thiccthighs
+  
 <u>Former Farters</u>
 - Korpher
 - Nesta
@@ -21,20 +22,20 @@ Five bumbling adventurers: a paladin, a monk, thief, a murderer, and a mental ca
 ## Series 2: Into Darkness
 Each for their own reasons, Thiccthighs, Slater, Grari, and their new companion, Nyx, have each ventured into the Underdark without a guide. "You'll be sorry," said the unwashed 13-foot two headed caretaker of Maugovrinheim as the first three ran headfirst into the ancient ruins of Menzo'Revisin. He wasn't wrong. By fate or by folly, all four will find themselves thrust together as misfortune finds them all in the sunless Underdark. Silly time is over. We've gone into darkness.
 
-**Episode 1:** <u>Velkynvelve</u> 
+**Episode 1:** <u>Velkynvelve</u><br> 
 Bad dreams, new friends, hard labor 
 
-**Episode 2:** <u>Escape</u>
+**Episode 2:** <u>Escape</u><br>
 Kevin, Demons, a priestess, Ilvara, Drider Nezznar and a mystery woman 
 
-**Episode 3:** <u>Pursuit</u>
+**Episode 3:** <u>Pursuit</u><br>
 Nezznar's on the trail
 
-**Episode 4:** <u>The Silken Paths</u>
+**Episode 4:** <u>The Silken Paths</u><br>
 Spiderbait and YukYuk, Belshazu, Buppido, and a weird horse with only two eyes and four legs 
 
-**Episode 5:** <u>Slouching towards Sloobdubop</u>
+**Episode 5:** <u>Slouching towards Sloobdubop</u><br>
 holy shit, you got a boat! 
 
-**Episode 6:** <u>Blood for the Deep Father</u>
+**Episode 6:** <u>Blood for the Deep Father</u><br>
 Shuushar, Ploopoopeen, Bloppblippodd, **Demogorgon**
