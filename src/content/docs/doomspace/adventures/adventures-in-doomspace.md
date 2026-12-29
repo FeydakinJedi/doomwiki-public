@@ -6,7 +6,7 @@ title: "Adventures in Doomspace"
 ##### Prequel Chapter 1: The Adventures of Johnny Two-String
 **Location:** [Hessius Prime](/doomspace/guidebook/the-setting/worlds/delta-perimeter/hessius-prime/), -1.3 × 10⁻⁷ GY until main story begins<br>
 **Johnny, Dannk, Skieff, and Vvlff** ride for glory.
-<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/0iY8wQVzmvSNvbun6X8h76?utm_source=generator&theme=0&si=b0aaabfab5894029" width="100%" height="75%" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe><br>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/0iY8wQVzmvSNvbun6X8h76?utm_source=generator&theme=0&si=b0aaabfab5894029" width="100%" height="100%" frameBorder="0" allowfullscreen=" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe><br>
 
 - Episode 1: Bloodstone Keep
 - Episode 2: Jobtown
