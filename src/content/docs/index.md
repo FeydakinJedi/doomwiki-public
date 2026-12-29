@@ -8,6 +8,6 @@ Look, we're not _really_ sure what time is. Okay, let me back that up: _I_, the 
 
 - [The Fart Squad](/fart-squad/the-fart-squad/)
 - Acquisitions Incorporated
-- [Fallout: Vault 505\]([The Dumbest Timeline Homepage | World Anvil](https://www.worldanvil.com/w/the-dumbest-timeline-burgell-feltchbunger))
+- [Fallout: Vault 505](https://www.worldanvil.com/w/the-dumbest-timeline-burgell-feltchbunger)
 - [Welcome to Doomspace](/doomspace/guidebook/welcome-to-doomspace/)
 - To the Eye of the World
