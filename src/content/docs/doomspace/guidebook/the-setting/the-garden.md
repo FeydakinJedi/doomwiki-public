@@ -12,12 +12,12 @@ The Helican System ([Helios](/doomspace/guidebook/the-setting/worlds/alpha-perim
 ## Map
 *Sectors designate distance from Helios and quadrants designate directions in The Garden*
 ### Sectors
-+α Sector is everything within a 1pc radius from Helios
-+β Sector is everything between 1 and 2pc radius from Helios
-+Γ Sector is everything between 2 and 3pc radius from Helios
-+Δ Sector is everything between 3 and 4pc radius from Helios
++α Sector is everything within a 1pc radius from Helios<br>
++β Sector is everything between 1 and 2pc radius from Helios<br>
++Γ Sector is everything between 2 and 3pc radius from Helios<br>
++Δ Sector is everything between 3 and 4pc radius from Helios<br>
 ### Quadrants
--Hiveward (I)
--Dreadward (II)
--Corpseward (III)
--Riftward (IV)
+-Hiveward (I)<br>
+-Dreadward (II)<br>
+-Corpseward (III)<br>
+-Riftward (IV)<br>
