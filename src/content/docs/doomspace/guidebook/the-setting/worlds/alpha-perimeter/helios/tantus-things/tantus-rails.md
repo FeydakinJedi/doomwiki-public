@@ -2,7 +2,7 @@
 title: "Tantus Rails"
 ---
 
-![Pasted image 20260906121303](/img/pasted-image-20260906121303.png)
+![[Pasted image 20260906121303](/img/pasted-image-20260906121303.png)](https://github.com/FeydakinJedi/doomwiki-public/blob/main/src/content/docs/public/img/tantooss.png?raw=true)
 ## Nexus
 - Hub South
 - Hub North
