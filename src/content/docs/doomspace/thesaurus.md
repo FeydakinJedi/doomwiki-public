@@ -3,7 +3,7 @@ title: "Thesaurus"
 ---
 
 *If you' don't wanna read much and would rather go off of vibes, below is a list of rough thematic analogs to various Doomspace species, classes, locations, etc. It is not a complete list.*<br>
-General vibes: Stoner Doom, Cosmic Horror, Gritty Scifi, Ancient Aliens, Cyberpunk<br>
+**General vibes:** Stoner Doom, Cosmic Horror, Gritty Scifi, Ancient Aliens, Cyberpunk<br>
 Further [Special Features](#special-features) of Doomspace are listed below this list.
 - [Aiel](/doomspace/guidebook/classes/the-kin/)
 - [Aiel Warrior](/doomspace/guidebook/classes/alqissai/)
