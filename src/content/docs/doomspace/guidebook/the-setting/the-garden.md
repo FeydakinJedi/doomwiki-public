@@ -2,7 +2,7 @@
 title: "The Garden"
 ---
 
-[The Garden | Desmos Map](https://www.desmos.com/calculator/avd5fphlqy)
+[The Garden | Desmos Map](https://www.desmos.com/calculator/avd5fphlqy)<br>
 If the galaxy is indeed a “dark forest” (as it is often described), then The Garden is a unique location found near the outer edge of the Origus arm of the galaxy, about 500pc from the midway of Origus and about 8420pc from Galactic Center. With a radius of about 4pc, The Garden houses a desirable cluster of systems providing habitable worlds for humanoid civilization. Beyond The Garden in the voidward direction is a great rift and heading towards the core leads to what is commonly known as Dreadspace, the vast uncharted expanse of the galaxy that may serve as home to who knows what.
 
 ![Pasted image 20260717195837](/img/pasted-image-20260717195837.png)
