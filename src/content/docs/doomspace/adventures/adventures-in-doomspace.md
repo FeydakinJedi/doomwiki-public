@@ -8,8 +8,8 @@ title: "Adventures in Doomspace"
 **Johnny, Dannk, Skieff, and Vvlff** ride for glory.
 <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/0iY8wQVzmvSNvbun6X8h76?utm_source=generator&theme=0&si=b0aaabfab5894029" width="100%" height="100%" frameBorder="0" allowfullscreen=" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe><br>
 
-- [Episode 1: Bloodstone Keep](/doomspace/adventures/JohnnyHesher/Ch1e1/)
-- [Episode 2: Jobtown](/doomspace/adventures/JohnnyHesher/Ch1e2/)
+- [Episode 1: Bloodstone Keep](/doomspace/adventures/johnnyhesher/Ch1e1/)
+- [Episode 2: Jobtown](/doomspace/adventures/johnnyhesher/Ch1e2/)
 - Episode 3: Mother
   
 ## Coming Soon
