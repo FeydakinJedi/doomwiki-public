@@ -13,4 +13,4 @@ Put me on the first shift then. I have a solution on the coordinates.<br>
 You have one hour, Borland, then back to the ship. The ogre is expendable. You are not.
 :::
 
-farts
+<iframe width="560" height="315" src="https://www.youtube.com/embed/wpemxI_ohQI?si=WPy-OyNUaTykOENQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
