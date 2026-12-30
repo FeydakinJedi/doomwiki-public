@@ -3,8 +3,7 @@ title: "Chapter 1, Episode 1: Bloodstone Keep"
 ---
 
 :::note[Infobox] 
-02-03-2016 | Necro Deathmort<br>
-https://necrodeathmort.bandcamp.com/track/02-03-2016<br>
+<iframe style="border: 0; width: 100%; height: 120px;" src="https://bandcamp.com/EmbeddedPlayer/album=2689618255/size=large/bgcol=333333/linkcol=0f91ff/tracklist=false/artwork=small/track=1008884796/transparent=true/" seamless><a href="https://necrodeathmort.bandcamp.com/album/volume-3">Volume.3 by Necro Deathmort</a></iframe><br>
 Classified Mission Log<br>
 Est. Date of Transcript: ~1300 years ago.<br>
 Location: Unavailable <br>
