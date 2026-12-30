@@ -57,6 +57,6 @@ A mix of free market and feudalism. Intense stratification and layered urban dev
 - Macrodata Refinement
 ###### [The Scar](/doomspace/guidebook/the-setting/worlds/alpha-perimeter/helios/tantus-things/the-scar/)
 #### [Tantus Rails](/doomspace/guidebook/the-setting/worlds/alpha-perimeter/helios/tantus-things/tantus-rails/)
-![Tantooss](/img/tantooss.png)
+![[Tantooss](/img/tantooss.png)](https://github.com/FeydakinJedi/doomwiki-public/blob/main/src/content/docs/public/img/tantooss.png?raw=true)
 
 <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/7tihmWmZC1Ej3zeJ7jLCbY?utm_source=generator&si=a0713c0507344635" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
